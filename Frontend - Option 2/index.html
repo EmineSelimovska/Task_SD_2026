@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Търсене на адреси</title>
+
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Търсене на адреси</h1>
+        <p class="subtitle">Въведете адрес в България</p>
+      </header>
+
+      <section class="search-section" style="position: relative">
+        <label for="addressInput" class="visually-hidden"> Адрес </label>
+
+        <input
+          type="text"
+          id="addressInput"
+          class="address-input"
+          placeholder="Въведете адрес тук..."
+          aria-label="Поле за въвеждане на адрес"
+          aria-autocomplete="list"
+          aria-controls="suggestions"
+          aria-expanded="false"
+          autocomplete="off"
+        />
+        <div id="loading" class="loading">Търсене...</div>
+        <ul id="suggestions" class="suggestions-list" role="listbox"></ul>
+      </section>
+
+      <section
+        id="results"
+        class="result-section"
+        role="region"
+        aria-live="polite"
+      ></section>
+    </main>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
