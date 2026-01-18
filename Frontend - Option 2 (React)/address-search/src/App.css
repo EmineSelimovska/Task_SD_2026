@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #333;
+  padding: 20px;
+}
+
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  position: relative;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1{
+  text-align: center;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.suggestions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #ccc;
+  background: white;
+  position: absolute;
+  width: 100%;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 10;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.suggestions-list li {
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.suggestions-list li:hover,
+.suggestions-list li.active {
+  background-color: #f2f4f7;
+}
+
+.results-section {
+  margin-top: 10px;
+}
+
+.result-item {
+  background: #fafafa;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.result-item:hover {
+  background-color: #f0f2f7;
+  transform: translateX(2px);
+}
+
+.clear-btn {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background-color: #f44336;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.clear-btn:hover {
+  background-color: #d32f2f;
+  transform: scale(1.02);
+}
+
+
+@media (max-width: 480px) {
+  .container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  input {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  .suggestions-list li,
+  .result-item {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .clear-btn {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
